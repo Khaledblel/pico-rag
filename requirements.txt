@@ -1,0 +1,14 @@
+# Linux without a GPU: install the CPU-only PyTorch first, it is much smaller:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+schemdraw==0.23
+resvg-py==0.5.0          # SVG -> PNG without system libraries
+PyYAML==6.0.5
+pymupdf==2.3
+docling-core==2.110.0    # reads Docling's cached output (step 2)
+langchain-text-splitters==1.2.0
+sentence-transformers==6.3.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+python-dotenv==1.2.4
+openai==3.74.1           # Azure OpenAI (step 8), through the v1 API
+streamlit==1.68.0        # the app

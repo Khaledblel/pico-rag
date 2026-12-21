@@ -1,0 +1,51 @@
+# Corpus documents. scripts/download_corpus.py fills in source_url (after
+# redirects), sha256, pages, build and downloaded.
+documents:
+- id: pico_datasheet
+  board: pico
+  title: Raspberry Pi Pico Datasheet
+  publisher: Raspberry Pi Ltd
+  source_url: https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf
+  landing_page: https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html
+  licence: CC BY-ND 4.0
+  file: corpus/pdf/pico_datasheet.pdf
+  sha256: bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb
+  pages: 31
+  build: release 22, built 2026-11-19 (d9d02bdfeecd)
+  downloaded: '2026-12-20'
+- id: pico_w_datasheet
+  board: pico_w
+  title: Raspberry Pi Pico W Datasheet
+  publisher: Raspberry Pi Ltd
+  source_url: https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008312-DS-3-pico-w-datasheet.pdf
+  landing_page: https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html
+  licence: CC BY-ND 4.0
+  file: corpus/pdf/pico_w_datasheet.pdf
+  sha256: ea1b76c6413f1afda7ea6fe5b3d3ba14fceafe92aa935590c5181220253bcd29
+  pages: 26
+  build: release 8, built 2026-11-19 (d9d02bdfeecd)
+  downloaded: '2026-12-20'
+- id: pico2_datasheet
+  board: pico2
+  title: Raspberry Pi Pico 2 Datasheet
+  publisher: Raspberry Pi Ltd
+  source_url: https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008299-DS-3-pico-2-datasheet.pdf
+  landing_page: https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html
+  licence: CC BY-ND 4.0
+  file: corpus/pdf/pico2_datasheet.pdf
+  sha256: cbcfaf881018c686495a2e53c7bd281e7e0a8217d79447d73eda7c8f74b7f675
+  pages: 24
+  build: release 5, built 2026-07-03 (d4e0f1799616)
+  downloaded: '2026-12-20'
+- id: pico2_w_datasheet
+  board: pico2_w
+  title: Raspberry Pi Pico 2 W Datasheet
+  publisher: Raspberry Pi Ltd
+  source_url: https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf
+  landing_page: https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html
+  licence: CC BY-ND 4.0
+  file: corpus/pdf/pico2_w_datasheet.pdf
+  sha256: f6e2108dff57547bc62664f164eaeb317878dc6164aa1e05f8081e6429b233aa
+  pages: 24
+  build: release 3, built 2026-11-19 (d9d02bdfeecd)
+  downloaded: '2026-12-20'

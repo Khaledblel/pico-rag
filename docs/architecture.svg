@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1284" height="352" viewBox="0 0 1284 352">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c757d"/></marker></defs>
+<rect width="1284" height="352" fill="#ffffff"/>
+<text x="24" y="30" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d" letter-spacing="0.6"><tspan font-weight="700" fill="#212529">INGESTION</tspan></text>
+<rect x="24" y="44" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<circle cx="46" cy="66" r="11" fill="#d9480f"/><text x="46" y="70.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="64" y="71" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Loading</text>
+<text x="38" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">PyMuPDF</text>
+<text x="38" y="113" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">4 PDFs, 105 pages</text>
+<rect x="234" y="44" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<circle cx="256" cy="66" r="11" fill="#d9480f"/><text x="256" y="70.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="274" y="71" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Parsing</text>
+<text x="248" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">Docling: layout, tables,</text>
+<text x="248" y="113" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">OCR of the pinouts</text>
+<line x1="212" y1="88.0" x2="231" y2="88.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="444" y="44" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<circle cx="466" cy="66" r="11" fill="#d9480f"/><text x="466" y="70.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="484" y="71" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Chunking</text>
+<text x="458" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">text, table, figure chunks</text>
+<text x="458" y="113" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">229, with metadata</text>
+<line x1="422" y1="88.0" x2="441" y2="88.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="654" y="44" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<circle cx="676" cy="66" r="11" fill="#d9480f"/><text x="676" y="70.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="694" y="71" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Embeddings</text>
+<text x="668" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">BAAI/bge-m3</text>
+<text x="668" y="113" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">1024 dimensions</text>
+<line x1="632" y1="88.0" x2="651" y2="88.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="864" y="44" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<circle cx="886" cy="66" r="11" fill="#d9480f"/><text x="886" y="70.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="904" y="71" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Indexing</text>
+<text x="878" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">Chroma (HNSW, cosine)</text>
+<text x="878" y="113" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">and BM25</text>
+<line x1="842" y1="88.0" x2="861" y2="88.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="24" y="194" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d" letter-spacing="0.6"><tspan font-weight="700" fill="#212529">EACH QUESTION</tspan></text>
+<rect x="24" y="208" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="38" y="235" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Question</text>
+<text x="38" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">English or French,</text>
+<text x="38" y="277" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">with the conversation</text>
+<rect x="234" y="208" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<circle cx="256" cy="230" r="11" fill="#d9480f"/><text x="256" y="234.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="274" y="235" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Retrieval</text>
+<text x="248" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">board filter, dense + BM25,</text>
+<text x="248" y="277" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">fusion, reranker: top 6</text>
+<line x1="212" y1="252.0" x2="231" y2="252.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="444" y="208" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<circle cx="466" cy="230" r="11" fill="#d9480f"/><text x="466" y="234.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="484" y="235" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Augmentation</text>
+<text x="458" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">rules, numbered sources,</text>
+<text x="458" y="277" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">pinout, question</text>
+<line x1="422" y1="252.0" x2="441" y2="252.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="654" y="208" width="186" height="88" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<circle cx="676" cy="230" r="11" fill="#d9480f"/><text x="676" y="234.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="694" y="235" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Generation</text>
+<text x="668" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">Azure OpenAI, strict JSON,</text>
+<text x="668" y="277" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">citations checked</text>
+<line x1="632" y1="252.0" x2="651" y2="252.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="864" y="208" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="878" y="235" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Views</text>
+<text x="878" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">spec checked on the pinout:</text>
+<text x="878" y="277" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">board, schematic, breadboard</text>
+<line x1="842" y1="252.0" x2="861" y2="252.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="1074" y="208" width="186" height="88" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="1088" y="235" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#212529">Answer</text>
+<text x="1088" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">text with its sources</text>
+<text x="1088" y="277" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">and the drawn views</text>
+<line x1="1052" y1="252.0" x2="1071" y2="252.0" stroke="#6c757d" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="957.0,134 957.0,164.0 327.0,164.0 327.0,205" fill="none" stroke="#6c757d" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="642.0" y="157.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6c757d" text-anchor="middle">searched for every question</text>
+<rect x="24" y="319" width="14" height="14" rx="3" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/><text x="46" y="330" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">runs locally</text><rect x="154" y="319" width="14" height="14" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/><text x="176" y="330" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">cloud: the only call to Azure OpenAI</text><circle cx="454" cy="326" r="8" fill="#d9480f"/><text x="470" y="330" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6c757d">the 8 steps of the RAG pipeline</text>
+</svg>

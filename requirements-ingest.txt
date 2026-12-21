@@ -1,0 +1,5 @@
+# Docling, for step 2: python scripts/ingest.py
+# Linux without a GPU: install the CPU-only PyTorch first (see requirements.txt),
+# with torchvision: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+-r requirements.txt
+docling==2.159.1
